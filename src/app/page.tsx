@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
@@ -39,6 +40,10 @@ const jsonLd = {
       })),
     },
   ],
+};
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
 };
 
 export default function HomePage() {
