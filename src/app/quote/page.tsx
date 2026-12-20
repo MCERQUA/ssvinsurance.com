@@ -9,14 +9,11 @@ import { SITE } from "@/lib/site";
 
 // Coverage options — update these for this niche after scaffolding
 const COVERAGE_OPTIONS = [
-  "General Liability",
-  "Property Insurance",
-  "Commercial Auto",
-  "Workers Compensation",
-  "Commercial Umbrella",
-  "Business Owners Policy (BOP)",
-  "Inland Marine / Equipment",
-  "Full Package",
+  "Full coverage (comprehensive, collision and liability)",
+  "Full coverage plus accessories and custom parts",
+  "Comprehensive and collision only",
+  "Liability only",
+  "Not sure yet",
 ];
 
 export default function QuotePage() {
